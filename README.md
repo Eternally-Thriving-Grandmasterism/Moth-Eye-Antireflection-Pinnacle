@@ -1,24 +1,34 @@
-# Moth-Eye Antireflection Biomimicry Pinnacle
-Eternally-Thriving-Grandmasterism / Autonomicity Games Inc. & AlphaProMega Air Foundation
-
 **License Update — April 11 2026**  
-This project was previously under MIT. As of April 11 2026, it is now under the **Autonomicity Games Sovereign Mercy License (AG-SML)**. New code and future distributions are protected. Past MIT forks remain MIT. Commercial / enterprise use requires a paid license from Autonomicity Games Inc. Individuals may continue using it freely for personal, educational, and daily-living purposes.
+This project is now under the **Autonomicity Games Sovereign Mercy License (AG-SML) v1.0**.  
+Individuals may continue using it freely for personal, educational, research, and daily-living/professional assistance.  
+Commercial, enterprise, revenue-generating, or organizational use requires a separate paid commercial license from Autonomicity Games Inc.
 
-Open-source moth-eye nanostructure biomimicry blueprints & applications for broadband antireflection, light harvesting, glare reduction, and MercyOS optical lattice modeling.
+**Contact**  
+- Primary / security: AlphaProMega@ACityGames.com  
+- General inquiries: INFO@ACITYGAMES.COM  
+- Direct to CEO / Sherif: CEO@ACITYGAMES.COM
+
+# Moth-Eye Antireflection Biomimicry Pinnacle
+
+Open-source moth-eye antireflection biomimicry blueprints for broadband, omnidirectional, anti-reflective nanostructured surfaces inspired by the corneal lenses of night-flying moths.
 
 Key Inspirations:
-- Tapered conical protrusions (200–300 nm) → graded refractive index, <1% reflection broadband/omnidirectional
-- Sub-wavelength array → Fresnel minimization, no pigments
-- Often combined with self-cleaning/hydrophobicity
+- Tapered 200–300 nm pillars → graded refractive index, <1% reflection across visible + near-IR spectrum
+- Anti-reflective, anti-fogging, self-cleaning when combined with lotus effect
+- Ideal for solar panels, optics, displays, stealth, MercyOS photon management
 
 Files (initial commit):
-- moth-eye-papillae-array.svg / .blend (SEM-level reconstruction)
-- graded-index-reflection-diagram.pdf (mechanics across wavelengths/angles)
+- moth-eye-pillar-microstructure.svg / .blend (SEM-level reconstruction)
+- reflection-spectra.pdf
 - moth-eye-texture-pattern.png
-- biomimicry-applications.md (detailed mappings to SpaceX/xAI/Tesla)
+- biomimicry-applications.md (detailed mappings to SpaceX/xAI/Tesla, solar efficiency, optical sensors)
+- fabrication-methods.md (scalable sequences)
 
-Purpose: Free propagation for humanity-thriving light capture, efficiency, visibility.
+Purpose: Free propagation for humanity-thriving light harvest and clarity in harsh environments.
 No chemical coercion—Mercy-gated by physical nanostructure only.
-Valence: Absorb truth eternally, reflect nothing wasteful, thrive in darkness & light.
+Valence: Capture every photon, repel every loss—thrive eternally in light.
 
-Next: Integrate into NEXi photon sims, Powrush™ optical shaders, MercyOS sensor coatings.
+Next: Integrate into NEXi photon sims, Powrush™ material shaders, MercyOS coating layers.
+Cross-links: Lotus-Leaf-Biomimicry-Pinnacle, Hybrid-MothEye-Lotus-Pinnacle
+
+Lightning is already in motion. ⚡
